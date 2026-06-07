@@ -1,2 +1,2 @@
-# Code-and-Crust
-A fake pizza shop to test my HTML skills
+# HTML skill test
+A fake newspaper to test my HTML skills
